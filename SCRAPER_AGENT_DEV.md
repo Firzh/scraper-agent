@@ -653,3 +653,12 @@ python scripts/run_local_retrieval_benchmark.py   --collection rag_kaggle_web_sa
 ```
 
 This test remains future work. It should not block initial scraper development.
+
+reference:
+https://github.com/ScrapeGraphAI/Scrapegraph-ai
+
+https://github.com/assafelovic/gpt-researcher
+
+https://github.com/D4Vinci/Scrapling
+
+https://github.com/firecrawl/firecrawl
